@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free, privacy-friendly writing and prompt utilities for creators, students, and developers.">
+  <meta name="theme-color" content="#101827">
+  <title>Free AI Toolkit — Useful tools, no account required</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Free AI Toolkit home"><span class="brand-mark">✳</span> Free AI Toolkit</a>
+    <nav><a href="#tools">Tools</a><a href="#about">About</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">FREE • OPEN SOURCE • PRIVACY FRIENDLY</div>
+      <h1>Small tools.<br><span>Big creative momentum.</span></h1>
+      <p>Practical writing and prompt utilities for students, creators, freelancers, and developers. Runs in your browser — your text stays on your device.</p>
+      <a class="primary-link" href="#tools">Explore the tools <span>↓</span></a>
+      <div class="hero-note"><span class="pulse"></span> No sign-up · No API key · No data sent to a server</div>
+    </section>
+
+    <section id="tools" class="section">
+      <div class="section-heading"><div><div class="eyebrow">THE TOOLBOX</div><h2>What are you working on?</h2></div><p>Choose a tool to get started.</p></div>
+      <div class="tool-grid">
+        <button class="tool-card active" data-tool="caption"><span class="tool-icon">✍</span><strong>Caption generator</strong><small>Draft social captions from a topic.</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="titles"><span class="tool-icon">▶</span><strong>YouTube title ideas</strong><small>Explore clickable title directions.</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="summary"><span class="tool-icon">≡</span><strong>Text summarizer</strong><small>Extract key sentences from long text.</small><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="image"><span class="tool-icon">▧</span><strong>Image prompt builder</strong><small>Structure a detailed image prompt.</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="workspace" aria-live="polite">
+      <div class="workspace-head"><div><div class="eyebrow">WORKSPACE</div><h2 id="tool-title">Caption generator</h2></div><span class="local-pill">● Runs locally</span></div>
+
+      <div id="caption-panel" class="panel">
+        <label for="caption-topic">What is your post about?</label>
+        <input id="caption-topic" placeholder="e.g. 5 useful AI websites for students">
+        <div class="two-col">
+          <div><label for="caption-platform">Platform</label><select id="caption-platform"><option>Instagram</option><option>LinkedIn</option><option>Facebook</option><option>TikTok</option></select></div>
+          <div><label for="caption-tone">Tone</label><select id="caption-tone"><option>Friendly</option><option>Professional</option><option>Exciting</option><option>Educational</option></select></div>
+        </div>
+        <button class="action-btn" id="make-caption">Create caption ideas</button>
+        <div id="caption-output" class="output" hidden></div>
+      </div>
+
+      <div id="titles-panel" class="panel" hidden>
+        <label for="video-topic">Video topic</label><input id="video-topic" placeholder="e.g. Beginner guide to Canva">
+        <div class="two-col"><div><label for="title-audience">Target audience</label><input id="title-audience" placeholder="e.g. beginners"></div><div><label for="title-style">Style</label><select id="title-style"><option>Curiosity</option><option>How-to</option><option>List</option><option>Direct</option></select></div></div>
+        <button class="action-btn" id="make-titles">Generate title ideas</button><div id="titles-output" class="output" hidden></div>
+      </div>
+
+      <div id="summary-panel" class="panel" hidden>
+        <label for="summary-text">Paste the text you want to summarize</label><textarea id="summary-text" rows="8" placeholder="Paste an article, notes, or a long paragraph here..."></textarea>
+        <div class="two-col"><div><label for="summary-length">Summary size</label><select id="summary-length"><option value="3">Short (3 sentences)</option><option value="5" selected>Medium (5 sentences)</option><option value="8">Detailed (8 sentences)</option></select></div><div class="metric"><span id="word-count">0</span><small>words entered</small></div></div>
+        <button class="action-btn" id="make-summary">Summarize text</button><p class="helper">This tool selects representative sentences locally. It does not use a generative AI model.</p><div id="summary-output" class="output" hidden></div>
+      </div>
+
+      <div id="image-panel" class="panel" hidden>
+        <label for="image-subject">Main subject</label><input id="image-subject" placeholder="e.g. A futuristic library in the mountains">
+        <div class="two-col"><div><label for="image-style">Visual style</label><select id="image-style"><option>Photorealistic</option><option>Cinematic</option><option>Minimalist 3D</option><option>Editorial illustration</option><option>Watercolor</option></select></div><div><label for="image-light">Lighting</label><select id="image-light"><option>Soft natural light</option><option>Golden hour</option><option>Dramatic studio lighting</option><option>Neon ambient light</option></select></div></div>
+        <div class="two-col"><div><label for="image-composition">Composition</label><select id="image-composition"><option>Wide establishing shot</option><option>Centered subject</option><option>Close-up detail</option><option>Top-down view</option></select></div><div><label for="image-ratio">Aspect ratio</label><select id="image-ratio"><option>16:9</option><option>1:1</option><option>9:16</option><option>4:5</option></select></div></div>
+        <button class="action-btn" id="make-image-prompt">Build image prompt</button><div id="image-output" class="output" hidden></div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="eyebrow">ABOUT THIS PROJECT</div><h2>Useful by design.<br>Private by default.</h2>
+      <p>Free AI Toolkit is an open-source collection of lightweight browser utilities. The current version uses local JavaScript logic and does not claim to generate model-powered AI responses. Contributions, bug reports, accessibility improvements, and new tool ideas are welcome.</p>
+      <div class="about-points"><span>✓ No account required</span><span>✓ No tracking scripts</span><span>✓ MIT licensed</span></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Free AI Toolkit</span><span>Made for learning and building in public.</span><a href="LICENSE">MIT License</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
